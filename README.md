@@ -13,7 +13,7 @@
 
 **Hi, I'm Yucheng!** ( •̀ᴗ•́ )و ✧
 
-I'm a PhD student in the [iLearn Lab](https://ilearn.hitsz.edu.cn/) at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/). I also work remotely with [HKUDS](https://github.com/HKUDS) at the University of Hong Kong. I studied at [Northeastern University](https://english.neu.edu.cn/) in China as an undergraduate.
+I'm a PhD student in the [iLearn Lab](https://ilearn.hitsz.edu.cn/) at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/). I also work with [HKUDS](https://github.com/HKUDS) at the University of Hong Kong. I studied at [Northeastern University](https://english.neu.edu.cn/) in China as an undergraduate.
 
 ## Open source
 
