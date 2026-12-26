@@ -19,13 +19,34 @@
 
 <p align="center"><em>PhD Student &middot; iLearn Lab &middot; Harbin Institute of Technology, Shenzhen</em></p>
 
-**Hi, I'm Yucheng!** (•̀ᴗ•́)و ✦
+I am a PhD student in the [iLearn Lab](https://ilearn.hitsz.edu.cn/) at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/). I am concurrently working with [HKUDS](https://github.com/HKUDS) at the University of Hong Kong. I earned my B.Eng. in Information Security from the [School of Software](https://english.neu.edu.cn/) at [Northeastern University](https://english.neu.edu.cn/).
 
-I am a PhD student in the [iLearn Lab](https://ilearn.hitsz.edu.cn/) at [Harbin Institute of Technology, Shenzhen](https://en.hitsz.edu.cn/). I also work with [HKUDS](https://github.com/HKUDS) at the University of Hong Kong. I earned my bachelor's degree in Information Security at [Northeastern University](https://english.neu.edu.cn/) in China.
+## Open Source
+
+<p>
+  <a href="https://github.com/iLearn-Lab/NovelClaw"><img align="left" width="88" alt="NovelClaw" src="assets/novelclaw.webp"></a>
+  <strong><a href="https://github.com/iLearn-Lab/NovelClaw">NovelClaw</a></strong> &nbsp; <sub>iLearn Lab &middot; Python</sub><br>
+  A structured workspace for long-form fiction. My research contribution was to help the writing agent <a href="https://github.com/iLearn-Lab/NovelClaw/commit/eac2fda3534205f5c70732e653b6f07a575f5ac9">retain an author's edits</a> as it drafts the next chapter.
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/iLearn-Lab/EvoHarness"><img align="left" width="88" alt="EvoHarness" src="assets/evoharness.webp"></a>
+  <strong><a href="https://github.com/iLearn-Lab/EvoHarness">EvoHarness</a></strong> &nbsp; <sub>iLearn Lab &middot; Python</sub><br>
+  A terminal-native harness for coding agents. My research contribution was to add <a href="https://github.com/iLearn-Lab/EvoHarness/commit/b8f323e151dbf43eeed0e76dbf4305a62c49106b">negative controls</a> that catch skills used outside their scope.
+</p>
+<br clear="left">
+
+<p>
+  <a href="https://github.com/HKUDS/Game-Anything"><img align="left" width="88" alt="Game-Anything" src="assets/game-anything.webp"></a>
+  <strong><a href="https://github.com/HKUDS/Game-Anything">Game-Anything</a></strong> &nbsp; <sub>HKUDS &middot; JavaScript</sub><br>
+  An interactive learning game platform. My research contribution was to add <a href="https://github.com/HKUDS/Game-Anything/commit/e6d53bc4ca865db93b08106c81363d027e12a10d">listing dates, player modes, and playtime estimates</a> to GameHub.
+</p>
+<br clear="left">
 
 ## Research
 
-Selected papers and preprints from my research are listed below. The full list and visual previews are available on my [academic homepage](https://xiao-zi-chen.github.io/).
+Selected papers and preprints are listed below. The full list and visual previews are available on my [academic homepage](https://xiao-zi-chen.github.io/).
 
 | Paper | Status | Link |
 | --- | --- | --- |
@@ -36,33 +57,23 @@ Selected papers and preprints from my research are listed below. The full list a
 | **Effective Does Not Mean Useful: Conditional Functional Substitutability for Redundancy and Scaling in Transformers** | arXiv preprint | [arXiv](https://arxiv.org/abs/2609.39259) |
 | **NodeJEPA: Structure-Conditioned Latent Prediction for Node-Level Graph Self-Supervised Learning** | arXiv preprint | [arXiv](https://arxiv.org/abs/2608.04381) |
 
-## Open Source
+## Research snapshots
 
-<p>
-  <a href="https://github.com/iLearn-Lab/NovelClaw"><img align="left" width="88" alt="NovelClaw" src="assets/novelclaw.webp"></a>
-  <strong><a href="https://github.com/iLearn-Lab/NovelClaw">NovelClaw</a></strong> &nbsp; <sub>iLearn Lab</sub><br>
-  A structured workspace for long-form fiction. I helped the writing agent <a href="https://github.com/iLearn-Lab/NovelClaw/commit/eac2fda3534205f5c70732e653b6f07a575f5ac9">remember an author's edits</a> as it drafts the next chapter.
-</p>
-<br clear="left">
-
-<p>
-  <a href="https://github.com/iLearn-Lab/EvoHarness"><img align="left" width="88" alt="EvoHarness" src="assets/evoharness.webp"></a>
-  <strong><a href="https://github.com/iLearn-Lab/EvoHarness">EvoHarness</a></strong> &nbsp; <sub>iLearn Lab</sub><br>
-  A terminal-native harness for coding agents. I added <a href="https://github.com/iLearn-Lab/EvoHarness/commit/b8f323e151dbf43eeed0e76dbf4305a62c49106b">negative controls</a> to catch skills used outside their scope.
-</p>
-<br clear="left">
-
-<p>
-  <a href="https://github.com/HKUDS/Game-Anything"><img align="left" width="88" alt="Game-Anything" src="assets/game-anything.webp"></a>
-  <strong><a href="https://github.com/HKUDS/Game-Anything">Game-Anything</a></strong> &nbsp; <sub>HKUDS</sub><br>
-  An interactive learning game platform. I added <a href="https://github.com/HKUDS/Game-Anything/commit/e6d53bc4ca865db93b08106c81363d027e12a10d">listing dates, player modes, and playtime estimates</a> to GameHub.
-</p>
-<br clear="left">
+<table>
+  <tr>
+    <td align="center"><strong>Invalid Depth Is Not Missing Depth</strong><br><img src="assets/research-invalid-depth-method.png" width="49%" alt="Invalid Depth method"><img src="assets/research-invalid-depth-case.png" width="49%" alt="Invalid Depth case"><br><sub>Method &middot; Case</sub></td>
+    <td align="center"><strong>Route-Aware FFN</strong><br><img src="assets/research-ffn-method.png" width="49%" alt="Route-Aware FFN method"><img src="assets/research-ffn-analysis.png" width="49%" alt="Route-Aware FFN analysis"><br><sub>Method &middot; Analysis</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>ATM</strong><br><img src="assets/research-atm-method.png" width="49%" alt="ATM method"><img src="assets/research-atm-case.png" width="49%" alt="ATM case"><br><sub>Method &middot; Case</sub></td>
+    <td align="center"><strong>Frozen in a Frame</strong><br><img src="assets/research-frozen-method.png" width="49%" alt="Frozen in a Frame method"><img src="assets/research-frozen-case.png" width="49%" alt="Frozen in a Frame case"><br><sub>Method &middot; Case</sub></td>
+  </tr>
+</table>
 
 ## Education
 
-- **PhD Student**, iLearn Lab, Harbin Institute of Technology, Shenzhen, 2027–
-- **B.Eng. in Information Security**, School of Software, Northeastern University, 2023–current
+- **PhD Student**, iLearn Lab, Harbin Institute of Technology, Shenzhen, 2027-present
+- **B.Eng. in Information Security**, School of Software, Northeastern University, 2023-present
 - **English**, TOEFL iBT 100
 
 ## Selected Highlight
