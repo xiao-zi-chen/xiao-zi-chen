@@ -24,6 +24,13 @@ I am a PhD student in the [iLearn Lab](https://ilearn.hitsz.edu.cn/) at [Harbin 
 ## Open Source
 
 <p>
+  <a href="https://github.com/xiao-zi-chen/INVALID-DEPTH-IS-NOT-MISSING-DEPTH"><img align="left" width="88" alt="ProxFill" src="assets/proxfill-method.png"></a>
+  <strong><a href="https://github.com/xiao-zi-chen/INVALID-DEPTH-IS-NOT-MISSING-DEPTH">ProxFill</a></strong> &nbsp; <sub>RGB-D perception &middot; Python</sub><br>
+  A training-free local XYZ intervention for RGB-D unseen object instance segmentation. See the <a href="https://xiao-zi-chen.github.io/INVALID-DEPTH-IS-NOT-MISSING-DEPTH/">project site</a> and <a href="https://xiao-zi-chen.github.io/INVALID-DEPTH-IS-NOT-MISSING-DEPTH/assets/proxfill-demo.mp4">case video</a>.
+</p>
+<br clear="left">
+
+<p>
   <a href="https://github.com/iLearn-Lab/NovelClaw"><img align="left" width="88" alt="NovelClaw" src="assets/novelclaw.webp"></a>
   <strong><a href="https://github.com/iLearn-Lab/NovelClaw">NovelClaw</a></strong> &nbsp; <sub>iLearn Lab &middot; Python</sub><br>
   A structured workspace for long-form fiction. My research contribution was to help the writing agent <a href="https://github.com/iLearn-Lab/NovelClaw/commit/eac2fda3534205f5c70732e653b6f07a575f5ac9">retain an author's edits</a> as it drafts the next chapter.
@@ -50,7 +57,7 @@ Selected papers and preprints are listed below. The full list and visual preview
 
 | Paper | Status | Link |
 | --- | --- | --- |
-| **Invalid Depth Is Not Missing Depth** | ICLR 2027 submission - arXiv preprint | [arXiv](https://arxiv.org/abs/2612.37311) |
+| **Invalid Depth Is Not Missing Depth** | ICLR 2027 accepted - arXiv preprint | [arXiv](https://arxiv.org/abs/2612.37311) ? [Project site](https://xiao-zi-chen.github.io/INVALID-DEPTH-IS-NOT-MISSING-DEPTH/) |
 | **What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation** | NeurIPS 2026 submission - arXiv preprint | [arXiv](https://arxiv.org/abs/2612.37213) |
 | **ATM: Why Latent World Models Can Fail to Plan** | arXiv preprint | [arXiv](https://arxiv.org/abs/2606.09028) |
 | **Frozen in a Frame: The Velocity Blind Spot in JEPA World Models** | arXiv preprint | [arXiv](https://arxiv.org/abs/2610.04585) |
