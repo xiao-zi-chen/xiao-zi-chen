@@ -57,7 +57,7 @@ Selected papers and preprints are listed below. The full list and visual preview
 
 | Paper | Status | Link |
 | --- | --- | --- |
-| **Invalid Depth Is Not Missing Depth** | ICLR 2027 accepted - arXiv preprint | [arXiv](https://arxiv.org/abs/2612.37311) ? [Project site](https://xiao-zi-chen.github.io/INVALID-DEPTH-IS-NOT-MISSING-DEPTH/) |
+| **Invalid Depth Is Not Missing Depth** | ICLR 2027 accepted - arXiv preprint | [arXiv](https://arxiv.org/abs/2612.37311) · [Project site](https://xiao-zi-chen.github.io/INVALID-DEPTH-IS-NOT-MISSING-DEPTH/) |
 | **What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation** | NeurIPS 2026 submission - arXiv preprint | [arXiv](https://arxiv.org/abs/2612.37213) |
 | **ATM: Why Latent World Models Can Fail to Plan** | arXiv preprint | [arXiv](https://arxiv.org/abs/2606.09028) |
 | **Frozen in a Frame: The Velocity Blind Spot in JEPA World Models** | arXiv preprint | [arXiv](https://arxiv.org/abs/2610.04585) |
