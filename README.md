@@ -69,7 +69,7 @@ Selected papers and preprints are listed below. The full list and visual preview
 <table>
   <tr>
     <td align="center"><strong>Invalid Depth Is Not Missing Depth</strong><br><img src="assets/research-invalid-depth-method.png" width="49%" alt="Invalid Depth method"><img src="assets/research-invalid-depth-case.png" width="49%" alt="Invalid Depth case"><br><sub>Method &middot; Case</sub></td>
-    <td align="center"><strong>Route-Aware FFN</strong><br><img src="assets/research-ffn-method.png" width="49%" alt="Route-Aware FFN method"><img src="assets/research-ffn-analysis.png" width="49%" alt="Route-Aware FFN analysis"><br><sub>Method &middot; Analysis</sub></td>
+    <td align="center" valign="middle"><strong>Route-Aware FFN</strong><br><img src="assets/research-ffn-method.png" width="34%" alt="Route-Aware FFN method"><img src="assets/research-ffn-analysis.png" width="64%" alt="Route-Aware FFN analysis"><br><sub>Method &middot; Analysis</sub></td>
   </tr>
   <tr>
     <td align="center"><strong>ATM</strong><br><img src="assets/research-atm-method.png" width="49%" alt="ATM method"><img src="assets/research-atm-case.png" width="49%" alt="ATM case"><br><sub>Method &middot; Case</sub></td>
